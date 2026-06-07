@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#header_image,#footer_image{
+    height: 46rem;
+    width: 100%;
+    background-image: url(/images/image1.png);
+}
+#header_image,#footer_image,#section_two_image,#section_three_image{
+    border: 0.5px solid rgba(49, 53, 52, 0.5);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+#header_image div,#footer_image div{
+    height: 4.5rem;
+    width: 31rem;
+    font-size: 3rem;
+    line-height: 4.5rem;
+    color: #F7ECE5;
+    background-color: #313534;
+    text-align: center;
+    margin: 25% auto;
+    font-weight: lighter;
+}
+#header_content,#section_two,#section_three{
+    border: 0.5px solid rgba(49, 53, 52, 0.5);
+    padding-bottom: 2.5rem;
+}
+#header_content h4,#section_two h4,#section_three h4{
+    font-size: 3rem;
+    color: #313534;
+    text-align: center;
+}
+#header_content p,#section_two p,#section_three p{
+    width: 70%;
+    margin: 1.5rem auto;
+    text-align: center;
+}
+#section_two h4,#section_three h4{
+    color: #F7ECE5;
+    margin-top: 2.5rem;
+}
+#section_two, #section_three{
+    color: #F7ECE5;
+    background-color: #313534;
+}
+#section_two_image{
+    height: 35rem;
+    background-image: url("/images/image2.png");
+}
+#section_two_image div{
+    height: 4.5rem;
+    width: 31rem;
+    font-size: 3rem;
+    line-height: 4.5rem;
+    color: #F7ECE5;
+    text-align: center;
+    margin: 15% auto;
+    background-color: rgba(49, 53, 52, 0.5);
+}
+#section_three_image{
+    height: 30rem;
+    background-image: url("/images/image3.png");
+}
+#section_three_image div{
+    height: 4.5rem;
+    width: 36rem;
+    font-size: 3rem;
+    line-height: 4.5rem;
+    color: #F7ECE5;
+    text-align: center;
+    margin: 12.5% auto;
+    background-color: rgba(49, 53, 52, 0.5);
+}

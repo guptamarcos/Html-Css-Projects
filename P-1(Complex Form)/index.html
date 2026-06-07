@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Complex Form</h1>
+    <form>
+      <fieldset style="width: 1280px;">
+        <legend>Personal Information</legend>
+
+        <label for="Name">Name</label>
+        <input type="text" id="Name" name="Name"/>  
+
+        <label for="email_id">Email</label>
+        <input type="email" id="email_id" name="email_id"/>  
+
+        <label for="phone_no">Phone</label>
+        <input type="tel" id="phone_no" name="phone_no"/>  
+
+        <label for="date_of_birth">Date of birth</label>
+        <input type="date" id="date_of_birth" name="date_of_birth"/>  
+        
+        <p style="display:inline-block">Gender</p>
+        <input type="radio" id="male" name="Gender" value="male"/>  
+        <label for="male">male</label>
+        <input type="radio" id="female" name="Gender" value="female"/>  
+        <label for="female">female</label>
+
+        <label for="country">Country</label>
+        <select id = "country" name = "country">
+          <option value="india">india</option>
+          <option value="u.s.a">United States</option>
+          <option value="Others">Others</option>
+        </select>
+      </fieldset>
+      <fieldset style="width: 960px;">
+        <legend>Address</legend>
+
+        <label for="street">street</label>
+        <input type="text" id="street" name="street"/>  
+
+        <label for="city">City</label>
+        <input type="text" id="city" name="city"/>  
+
+        <label for="state">State</label>
+        <input type="text" id="state" name="state"/>  
+
+        <label for="zip_code">Zip Code</label>
+        <input type="number" id="zip_code" name="zip_code"/>  
+      </fieldset>
+      <fieldset style="width:960px">
+        <legend>Other Information</legend>
+        <p style="display:inline-block">Comments</p>
+        <textarea id = "textarea" name="textarea" cols="60" rows="10"></textarea>
+        <label for="conditions_accept">I agree to the terms of service</label>
+        <input type="checkbox" id="conditions_accept" name="conditions_accept" value="conditions_accept"/>
+      </fieldset>
+      <button>submit</button>
+    </form>
+    
+  </body>
+</html>

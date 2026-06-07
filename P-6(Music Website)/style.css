@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto";
+    color: white;
+}
+/* HEADER PART */
+#navbar{
+    height: 55px;
+    background-color: #270082;
+    display: flex;
+}
+#logo{
+    width: 50%;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#links{
+    width: 40%;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+}
+#navbar a{
+    font-size: 18px;
+    text-decoration: none;
+}
+#hero_image{
+    height: 960px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("hero_image.png");
+    background-size: 100% 100%;
+}
+#hero_image h1{
+    text-align: center;
+    font-size: 72px;
+    font-weight: 700;
+}
+#hero_image h6{
+    text-align: center;
+    font-size: 24px;
+    font-weight: 400;
+    margin-block: 2rem;
+    line-height: 2rem;
+}
+#hero_image p{
+    font-size: 18px;
+    font-weight: 300;
+    color: white;
+    text-align: center;
+}
+/* MAIN SECTION */
+#music{
+    height: 900px;
+    background-color: #281154;
+    position: relative;
+}
+#musiccontainer{
+    height: 50%;
+    width: 55%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#musiccontainer h2{
+    font-size: 36px;
+}
+#musiccontainer div{
+    font-size: 20px;
+}
+#musiccontainer p{
+    font-size: 18px;
+    color: white;
+    letter-spacing: 0.8px;
+    word-spacing: 2px;
+    line-height: 26px;
+    text-align: center;
+}
+#musiccontainer button{
+    height: 60px;
+    width: 180px;
+    background-color: #DC0000;
+    font-size: 18px;
+    font-weight: 300;
+}
+#text{
+    font-weight: lighter;
+}
+/* TABPHONEIMAGE */
+#tabphoneimage{
+    height: 840px;
+    width: 60%;
+    background: url("ipad-iphone.png");
+    background-size: 100% 100%;
+    position: absolute;
+    margin: 2% 0 0 20%; 
+}
+/* READMORE SECTION */
+#readmore{
+    height: 1140px;
+}
+#read{
+    height: 25%;
+    width: 70%;
+    margin: auto;
+    margin-top: 30%;
+}
+#read h3{
+    color: black;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+}
+#read p{
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 32px;
+    text-align: center;
+    margin: 3% 0px;
+}
+#button_div{
+    text-align: center;
+}
+#read button{
+    height: 50px;
+    width: 133px;
+    background-color: #37008E;
+    font-size: 18px;
+    font-weight: 300;
+}
+#macphoto{
+    height: 700px;
+    width: 80%;
+    background-image: url("mac.png");
+    background-size: 100% 100%;
+    margin: auto;
+    margin-top: 3%;
+}
+/* ABOUT SECTION */
+#about{
+    height: 900px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-image: url("video.png");
+    background-size: 100% 100%;
+}
+#about div{
+    height: 150px;
+    width: 940px;
+    margin-top: 15%;
+}
+#about h4{
+    font-size: 24px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+#about p{
+    font-size: 1rem;
+    line-height: 1.25rem;
+    text-align: center;
+    color: white;
+}
+#giftcards{
+    height: 30rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#giftcontainer{
+    height: 75%;
+    width: 60%;
+    display: flex;
+}
+#giftphoto{  
+    height: 100%;
+    width: 45%;
+    background-image: url("gift_card.png");
+    background-size: 100% 100%;
+}
+#gifttext{
+    height: 100%;
+    width: 55%;
+    padding: 3% 0 0 3%;
+}
+#gifttext h5,p{
+    color: black;
+}
+#gifttext h5{
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+#gifttext p{
+    line-height: 28px;
+    margin-bottom:20px;
+    text-align: left;
+}
+#gifttext button{
+    height: 40px;
+    width: 114px;
+    background-color: #37008E;
+    font-size: 18px;
+}
+/* FOOTER SECTION */
+#explore{
+    height: 240px;
+    background-color: #1B0058;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#explorecontainer{
+    width: 950px;
+    display: flex;
+    justify-content: space-between;
+}
+#explorecontainer h6{
+    font-size: 18px;
+}
+#explorecontainer ul{
+    font-size: 14px;
+    list-style-type: none;
+    margin-top: 1rem;
+}
+#explorecontainer a{
+    text-decoration: none;
+    line-height: 20px;
+}
+#lastpart{
+    height: 52px;
+    background-color: #270082;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

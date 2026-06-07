@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap');
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+/* HEADER SECTION */
+#navbar{
+    height: 75px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    z-index: 9999;
+}
+#header_logo{
+    width: 50%;
+}
+#logo{
+    width: 23%;
+    height: 90px;
+    display: flex;
+    margin-left: 20%;
+}
+#header_photo{
+    height: 75px;
+    width: 75px;
+    background-image: url("logo.png");
+    background-size: cover;
+}
+#header_text{
+    margin-top:10%;
+    color: rgb(4, 149, 4);
+    font-family: Russo One;
+    font-size: 20px;
+}
+#header_text span{
+    font-size: 42px;
+    font-weight: bold;
+    font-family: "Russo One";
+}
+#bars{
+    width: 50%;
+    padding-right: 20%;
+    text-align: right;
+}
+#heading{
+    height: 720px;
+    width: 100vw;
+}
+#heading_container{
+    height: 70%;
+    width: 70%;
+    margin: 2% auto;
+    display: flex;
+}
+#heading_container_photo{
+    width: 38%;
+    height: 100%;
+    background-image: url("hero_image.png");
+    background-size: 100% 100%;
+}
+#heading_container_content{
+    width: 50%;
+    height: 75%;
+    margin-left: 5%;
+    align-self: center;
+}
+#heading_container_content div{
+    height: 35px;
+    width: 205px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color:#149F39;
+    font-weight: light;
+    font-size: 14px;
+}
+#heading_container_content h2{
+    font-size: 84px;
+    font-weight: 500;
+    margin: 3% 0;
+}
+#heading_container_content p{
+    margin: 3% 0;
+}
+#heading_container_content button{
+    height: 45px;
+    width: 175px;
+    font-size: 24px;
+    border: none;
+    color: white;
+    background-color: #FFC066;
+}
+#advantages{
+    width: 50%;
+    height: 15%;
+    margin: auto;
+    margin-top: 3%;
+    display: flex;
+}
+#Discount_Voucher,#Fresh_Healthy_Food,#Fast_home_delivery{
+   flex: 1;
+   display: flex;
+}
+#Discount_Voucher_photo,#Fresh_Healthy_Food_photo,#Fast_home_delivery_photo{
+    width: 33%;
+    height: 90%;
+}
+#Discount_Voucher_photo{
+    background-image: url("discount.png");
+    background-size: 100% 100%;
+}
+#Fresh_Healthy_Food_photo{
+    background-image: url("fresh.png");
+    background-size: 100% 100%;
+}
+#Fast_home_delivery_photo{
+    background-image: url("delivery.png");
+    background-size: 100% 100%;
+}
+#Discount_Voucher_text,#Fresh_Healthy_Food_text,#Fast_home_delivery_text{
+    font-size: 16px;
+    margin-top: 10px;
+    padding-right: 5px;
+    padding-left: 8px;
+}
+#Discount_Voucher_text h4,#Fresh_Healthy_Food_text h4,#Fast_home_delivery_text h4{
+    font-size: 20px;
+    margin-top: 10px;
+}
+#Discount_Voucher_text p,#Fresh_Healthy_Food_text p,#Fast_home_delivery_text p{
+    font-size: 16px;
+    margin-top: 6px;
+}
+/* MAIN SECTION */
+#Menu{
+    height: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+#explore_menu{
+    width: 80%;
+    height: 95%;
+    display: grid;
+    grid-template-rows: repeat(4,1fr);
+    grid-template-columns: repeat(4,1fr);
+    gap: 1rem;
+}
+#our_menu{
+    grid-column-start: 1;
+    grid-column-end: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#our_menu button{
+    height: 44px;
+    width: 144px;
+    background-color: #149F39;
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    border: none;
+    margin-top:5%;
+}
+#our_menu h4{
+    font-size: 36px;
+    font-weight: 400;
+    margin-top: 1%;
+}
+#img1{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    background-image: url(grid_image1.png);
+    background-size: 100% 100%;
+}
+#img2{
+    grid-row-start: 2;
+    grid-row-end: 4; 
+    background-image: url(grid_image2.png);
+    background-size: 100% 100%;
+}
+#img3{
+    background-image: url(grid_image3.png);
+    background-size: 100% 100%;
+}
+#img4{
+    grid-row-start: 3;
+    grid-row-end: 5;
+    background-image: url(grid_image7.png);
+    background-size: 100% 100%;
+}
+#img5{
+    background-image: url(grid_image4.png);
+    background-size: 100% 100%;
+}
+#img6{
+    background-image: url(grid_image5.png);
+    background-size: 100% 100%;
+}
+#img7{
+    background-image: url(grid_image6.png);
+    background-size: 100% 100%;
+}
+/* FOOTER SECTION*/
+#lastpart{
+    height: 280px;
+    width: 100%;
+    background-color: #FFF0DB;
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+#container{
+    height: 150px;
+    width: 986px;
+    display: flex;
+    align-items: center;
+}
+#container h6{
+    font-size: 16px;
+    font-weight: light;
+    margin-bottom: 12px;
+    color: rgb(97, 97, 97);
+}
+#footer_logo,#Main_link,#Support,#Join_Our_Newsletter{
+    flex: 1;
+}
+#footer_logo{
+    height: 76px;
+    display: flex;
+}
+#footer_photo{
+    height: 60px;
+    width: 60px;
+    background-image: url("logo.png");
+    background-size: cover;
+}
+#footer_text{
+    color: rgb(4, 149, 4);
+    font-family: Russo One;
+    font-size: 16px;
+    margin-top:8%;
+}
+#footer_text span{
+    font-size: 32px;
+    font-weight: bold;
+    font-family: Russo One;
+}
+#Main_link a, #Support a{
+   text-decoration: none;
+   font-size: 14px;
+   color: black;
+   font-weight: light;
+}
+#Main_link ul,#Support ul{
+    list-style-type: none;
+}
+#Join_Our_Newsletter div{
+    margin-top: 14px;
+}
+#Email_id{
+    width: 100%;
+}
+#Follow_us{
+    color: rgb(97, 97, 97);
+    font-weight: bold;
+    font-size: 16px;
+}
+#diff_logos{
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+}

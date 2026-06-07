@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#wrapper{
+    width: 60%;
+    background-color: #E5E5FD;
+    border: 8px solid #1d1e4c;
+    margin: 0 auto;
+    padding: 3.5%;
+}
+header{
+    height: 20rem;
+    margin-bottom: 2.5rem;
+    display: flex;
+}
+header figure{
+    width: 35%;
+    background-image: url("apj.jpg");
+    background-size: cover;
+    border-radius: 45%;
+}
+header div{
+    width: 60%;
+    margin-left: 5%;
+    margin-top: 25%;
+}
+header div h2{
+    font-size: 3.27rem;
+}
+header div h3{
+    text-align: right;
+    margin-right: 1%;
+}
+main h1{
+    font-size: 4rem;
+    font-weight: 600;
+    margin: 0 0 1rem 0;
+}
+main p{
+    letter-spacing: 1px;
+    word-spacing: justify;
+    line-height: 1.25rem;
+}
+main h5{
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin: 1rem 0 1rem 0;
+}
+main ul{
+    margin-left: 2rem;
+    line-height: 1.25rem;
+    margin-bottom: 2rem;
+}
+footer{
+    text-align: right;
+}
+footer a{
+    text-decoration: none;
+}

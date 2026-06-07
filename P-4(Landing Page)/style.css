@@ -1,0 +1,115 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* SECTION (TOP) */
+#top{
+    display: flex;
+    justify-content: center;
+}
+#top div{
+    font-size: 84px;
+    height: 360px;
+    color: white;
+    line-height: 72px;
+    padding-top: 90px;
+}
+#name{
+    font-size: 44px;
+}
+#top{
+    height: 100vh;
+    background-image: url("developer.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+/* SECTION (TEXT)*/
+#text{
+    height: 279px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#text div{
+    font-size: 72px;
+    color: white;
+}
+span{
+    font-size: 120px;
+}
+/* MAIN */
+#skills{
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#box1{
+    height: 450px;
+    width: 1066px;
+    display: flex;
+    justify-content: space-between;
+}
+#web,#app,#ui_ux{
+    width: 320px;
+    border-radius: 3%;
+    border: 2px solid rgb(214, 212, 212);
+    box-shadow: 1px 3px 3px rgb(214, 212, 212);
+}
+#web h5,#app h5,#ui_ux h5{
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: light;
+}
+#web p,#app p,#ui_ux p{
+    margin-top: 18px;
+    line-height: 16px;
+}
+#web_skills,#app_skills,#ui_ux_skills{
+    padding: 16px;
+}
+/* SECTION (CONTACT_ABOUT) */
+#contact_about{
+    height: 378px;
+    display: flex;
+}
+#contact_me,#about_me{
+    width: 50%;
+    color: white;
+    padding: 50px;
+}
+#contact_me{
+    background-color: #515603;
+}
+#about_me{
+    background-color: #722300;
+}
+#contact_me h3, #about_me h3{
+    font-size: 64px;
+    line-height: 100px;
+    font-weight: lighter;
+}
+#contact_me p, #about_me p{
+    font-size: 20px;
+    line-height: 24px;
+    white-space: normal;
+    font-family: 'Times New Roman', Times, serif;
+}
+#contact_me mailto{
+    font-size: 20px;
+}
+/* FOOTER */
+#lastline{
+    height: 138px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#lastline div{
+    color: white;
+    font-size : 24px;
+    font-family: roboto;
+    font-weight: 400;
+}

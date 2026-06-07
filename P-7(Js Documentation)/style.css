@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Russo+One&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+body{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 15% 85%;
+}
+header{
+    background-color: #EBEBEB;
+    border: 1px solid black;
+}
+header h1, header div{
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;;
+}
+header h1{
+    height: 6rem;
+    font-size:1.75rem;
+    text-align: center;
+    padding-top: 1rem;
+}
+header div{
+    height: 3rem;
+    font-size: 1rem;
+    padding-left: 1.25rem;
+    padding-top: 1rem;
+}
+header a{
+    text-decoration: none;
+    color: black;
+}
+#WYSAK{
+    height: 4.5rem;
+}
+main{
+    padding-left: 5%;
+    padding-right: 10%;
+}
+main h4{
+    font-size: 1.5rem;
+}
+main section{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+main p{
+    margin-top: 2rem;
+}
+main ul{
+    margin-left: 2rem;
+}
+main li{
+    margin-top: 1.5rem;
+}
+#code-block{
+    height: 6rem;
+    background-color: #EBEBEB;
+    margin-top: 2rem;
+    padding: 1rem 0px 0px 1.5rem;
+}
+#knowledge ul{
+    margin-top: 1.5rem;
+}
